@@ -1,5 +1,11 @@
 # War · Premium Dark
 
+**[▶ Play War in your browser](https://war-premium-dark.bouncyplum32.chatgpt.site/)**
+
+Anyone with the link can play. No account or installation required. [Try a Twist of Fate](https://war-premium-dark.bouncyplum32.chatgpt.site/?seed=2) or [practice loops](https://war-premium-dark.bouncyplum32.chatgpt.site/?practice).
+
+## Local development
+
 Playtest build 1.0.0-rc.1 from Card Game Factory RUN-0001. Serve with `python3 -m http.server 3000 --directory web` and open http://localhost:3000/ in a browser. No build tools, runtime packages or external assets are needed.
 
 The first visit opens deal 98487 with a natural King of Hearts and a War on round two. Collect, flip, and reveal the War. New game offers a fresh random shuffle, numbered deals and a five-card loop practice fixture. Replay repeats the current deal. History retains the latest 250 comparisons. Browser autoplay keeps loops going until End as draw.
