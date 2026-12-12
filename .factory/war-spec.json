@@ -1,0 +1,84 @@
+{
+  "name": "Enhanced Traditional War",
+  "version": "1.0.0",
+  "players": [
+    "human",
+    "computer"
+  ],
+  "deck": {
+    "suits": [
+      "clubs",
+      "diamonds",
+      "hearts",
+      "spades"
+    ],
+    "ascendingRanks": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "J",
+      "Q",
+      "K",
+      "A"
+    ],
+    "compare": "rank_only"
+  },
+  "deal": {
+    "shuffle": "seeded",
+    "alternating": true,
+    "first": "human",
+    "cardsEach": 26
+  },
+  "tie": {
+    "faceDownEach": "min(3, smallerRemainingPile - 1)",
+    "faceUpEach": 1,
+    "beforeDrawing": {
+      "oneEmpty": "other_collects_and_wins",
+      "bothEmpty": "draw_keep_pot"
+    },
+    "furtherTie": {
+      "onlyOneEmpty": "exhausted_player_collects_entire_pot",
+      "bothEmpty": "draw_keep_pot",
+      "neitherEmpty": "repeat"
+    }
+  },
+  "award": {
+    "destination": "bottom",
+    "pairs": "chronological",
+    "withinPair": "round_winner_first"
+  },
+  "end": {
+    "winCards": 52,
+    "repeat": "identical_ordered_card_ids_in_both_piles_at_empty_pot_round_start_including_deal",
+    "play": {
+      "includesBrowserAutoplay": true,
+      "repeat": "show_cycle_continue_until_player_ends_as_draw"
+    },
+    "automation": {
+      "fullLoops": 3,
+      "firstReturnCounts": true,
+      "verify": "each_intermediate_position",
+      "divergence": "bug",
+      "afterThreeLoops": "draw"
+    }
+  },
+  "experience": [
+    "animated_reveals",
+    "manual_step",
+    "adjustable_autoplay",
+    "pause",
+    "history",
+    "statistics",
+    "seeded_replay"
+  ],
+  "evaluation": {
+    "firstSeed": 1,
+    "lastSeedInclusive": 1000
+  }
+}

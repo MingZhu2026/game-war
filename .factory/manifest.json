@@ -1,0 +1,29 @@
+{
+  "run_id": "RUN-0001",
+  "factory": {
+    "repository": "MingZhu2026/card-game-factory",
+    "version": "0.0.2",
+    "commit": "fab7aad16b1107edd2bf17f312fa0479f7bff962"
+  },
+  "specification": {
+    "version": "1.0.0",
+    "sha256": "41629da44091e83fcea6dc31f934ff10e89961c099994ed30f9fa087c925f0ff"
+  },
+  "design": {
+    "status": "approved",
+    "conceptPath": "docs/design/war/concepts.png",
+    "selection": "E \u00b7 Premium Dark",
+    "version": "1.0.0",
+    "sha256": "d751fa1c7da3f9e426f4277a41644c18d6738d68237429c5f8d682aca07c00e0",
+    "approval": "Owner, 2026-12-12, prototype bae36db with detailed traditional courts",
+    "conceptSha256": "6b281ce73e62a52da87295179da721ee76ad4b479bde52be32bdb1849ef385fd",
+    "prototypePath": "docs/design/war/demo/index.html",
+    "prototypeSha256": "8d8d6e2ba58cf1253ea5a40165bc439c0fe5687e7f871ce7f588c96ad9b41922",
+    "prototypeVersion": "0.3.0-draft"
+  },
+  "product": {
+    "repository": "MingZhu2026/game-war",
+    "version": "1.0.0-rc.1"
+  },
+  "runtimeDependencies": []
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>War · Premium Dark</title>
+  <link rel="stylesheet" href="style.css" /><canvas></canvas>
+  <main>
+    <header>
+      <h1>WAR</h1>
+      <div class="rule" id="round"></div>
+    </header>
+    <section>
+      <aside id="left"></aside>
+      <div id="cards"></div>
+      <aside id="right"></aside>
+    </section>
+    <div aria-live="polite">
+      <h2 id="result"></h2>
+      <p id="detail"></p>
+      <button hidden id="end">End as draw</button>
+    </div>
+    <nav>
+      <button id="newgame">New game</button><button id="flip">Flip cards</button
+      ><button id="auto">▶︎ Auto play</button
+      ><button id="speed" aria-label="Change speed">1×</button
+      ><button id="past">History</button>
+    </nav>
+    <footer>
+      <button id="seed"></button><button id="replay">↻ Replay</button
+      ><button id="help">How to play</button>
+    </footer>
+  </main>
+  <dialog id="modal">
+    <button id="close">Close</button>
+    <div id="panel"></div>
+  </dialog>
+  <script type="module" src="app.mjs"></script>
+</html>

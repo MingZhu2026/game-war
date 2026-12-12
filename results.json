@@ -1,0 +1,8008 @@
+{
+  "counts": {
+    "computer": 499,
+    "human": 501
+  },
+  "results": [
+    {
+      "seed": 1,
+      "outcome": "computer",
+      "rounds": 228,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 2,
+      "outcome": "human",
+      "rounds": 74,
+      "wars": 5,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 3,
+      "outcome": "computer",
+      "rounds": 200,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 4,
+      "outcome": "computer",
+      "rounds": 174,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 5,
+      "outcome": "computer",
+      "rounds": 66,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 6,
+      "outcome": "human",
+      "rounds": 75,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 7,
+      "outcome": "computer",
+      "rounds": 296,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 8,
+      "outcome": "human",
+      "rounds": 322,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 9,
+      "outcome": "human",
+      "rounds": 102,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 10,
+      "outcome": "computer",
+      "rounds": 41,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 11,
+      "outcome": "computer",
+      "rounds": 102,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 12,
+      "outcome": "computer",
+      "rounds": 218,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 13,
+      "outcome": "computer",
+      "rounds": 228,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 14,
+      "outcome": "computer",
+      "rounds": 564,
+      "wars": 44,
+      "twists": 1,
+      "biggest": 26
+    },
+    {
+      "seed": 15,
+      "outcome": "computer",
+      "rounds": 174,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 16,
+      "outcome": "computer",
+      "rounds": 48,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 17,
+      "outcome": "human",
+      "rounds": 234,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 18,
+      "outcome": "computer",
+      "rounds": 228,
+      "wars": 16,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 19,
+      "outcome": "human",
+      "rounds": 83,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 20,
+      "outcome": "human",
+      "rounds": 96,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 21,
+      "outcome": "human",
+      "rounds": 150,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 22,
+      "outcome": "computer",
+      "rounds": 366,
+      "wars": 25,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 23,
+      "outcome": "human",
+      "rounds": 74,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 24,
+      "outcome": "computer",
+      "rounds": 92,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 25,
+      "outcome": "human",
+      "rounds": 129,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 26,
+      "outcome": "human",
+      "rounds": 94,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 27,
+      "outcome": "human",
+      "rounds": 314,
+      "wars": 19,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 28,
+      "outcome": "computer",
+      "rounds": 74,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 29,
+      "outcome": "human",
+      "rounds": 211,
+      "wars": 20,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 30,
+      "outcome": "human",
+      "rounds": 50,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 31,
+      "outcome": "human",
+      "rounds": 166,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 32,
+      "outcome": "human",
+      "rounds": 659,
+      "wars": 41,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 33,
+      "outcome": "human",
+      "rounds": 138,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 34,
+      "outcome": "computer",
+      "rounds": 122,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 35,
+      "outcome": "human",
+      "rounds": 248,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 36,
+      "outcome": "computer",
+      "rounds": 33,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 37,
+      "outcome": "human",
+      "rounds": 84,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 38,
+      "outcome": "computer",
+      "rounds": 468,
+      "wars": 33,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 39,
+      "outcome": "human",
+      "rounds": 83,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 16
+    },
+    {
+      "seed": 40,
+      "outcome": "computer",
+      "rounds": 133,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 41,
+      "outcome": "computer",
+      "rounds": 331,
+      "wars": 26,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 42,
+      "outcome": "human",
+      "rounds": 160,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 43,
+      "outcome": "computer",
+      "rounds": 277,
+      "wars": 19,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 44,
+      "outcome": "human",
+      "rounds": 337,
+      "wars": 29,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 45,
+      "outcome": "computer",
+      "rounds": 184,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 46,
+      "outcome": "human",
+      "rounds": 112,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 47,
+      "outcome": "computer",
+      "rounds": 51,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 48,
+      "outcome": "computer",
+      "rounds": 303,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 49,
+      "outcome": "computer",
+      "rounds": 280,
+      "wars": 19,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 50,
+      "outcome": "human",
+      "rounds": 278,
+      "wars": 25,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 51,
+      "outcome": "computer",
+      "rounds": 48,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 52,
+      "outcome": "computer",
+      "rounds": 172,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 53,
+      "outcome": "computer",
+      "rounds": 194,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 54,
+      "outcome": "computer",
+      "rounds": 83,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 55,
+      "outcome": "human",
+      "rounds": 519,
+      "wars": 30,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 56,
+      "outcome": "computer",
+      "rounds": 112,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 57,
+      "outcome": "computer",
+      "rounds": 118,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 58,
+      "outcome": "computer",
+      "rounds": 52,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 59,
+      "outcome": "computer",
+      "rounds": 64,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 60,
+      "outcome": "computer",
+      "rounds": 328,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 61,
+      "outcome": "human",
+      "rounds": 66,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 62,
+      "outcome": "computer",
+      "rounds": 116,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 63,
+      "outcome": "computer",
+      "rounds": 755,
+      "wars": 49,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 64,
+      "outcome": "computer",
+      "rounds": 162,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 65,
+      "outcome": "computer",
+      "rounds": 373,
+      "wars": 28,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 66,
+      "outcome": "computer",
+      "rounds": 232,
+      "wars": 19,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 67,
+      "outcome": "human",
+      "rounds": 322,
+      "wars": 29,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 68,
+      "outcome": "human",
+      "rounds": 321,
+      "wars": 30,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 69,
+      "outcome": "human",
+      "rounds": 220,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 70,
+      "outcome": "computer",
+      "rounds": 61,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 24
+    },
+    {
+      "seed": 71,
+      "outcome": "computer",
+      "rounds": 168,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 72,
+      "outcome": "computer",
+      "rounds": 136,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 73,
+      "outcome": "computer",
+      "rounds": 91,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 74,
+      "outcome": "computer",
+      "rounds": 116,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 75,
+      "outcome": "computer",
+      "rounds": 110,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 76,
+      "outcome": "computer",
+      "rounds": 505,
+      "wars": 35,
+      "twists": 1,
+      "biggest": 26
+    },
+    {
+      "seed": 77,
+      "outcome": "human",
+      "rounds": 120,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 78,
+      "outcome": "computer",
+      "rounds": 176,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 79,
+      "outcome": "human",
+      "rounds": 92,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 80,
+      "outcome": "computer",
+      "rounds": 73,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 12
+    },
+    {
+      "seed": 81,
+      "outcome": "human",
+      "rounds": 104,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 82,
+      "outcome": "computer",
+      "rounds": 112,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 83,
+      "outcome": "computer",
+      "rounds": 118,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 84,
+      "outcome": "human",
+      "rounds": 236,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 85,
+      "outcome": "computer",
+      "rounds": 46,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 86,
+      "outcome": "human",
+      "rounds": 152,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 87,
+      "outcome": "computer",
+      "rounds": 148,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 88,
+      "outcome": "computer",
+      "rounds": 106,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 89,
+      "outcome": "human",
+      "rounds": 223,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 90,
+      "outcome": "computer",
+      "rounds": 71,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 91,
+      "outcome": "computer",
+      "rounds": 78,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 92,
+      "outcome": "human",
+      "rounds": 166,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 93,
+      "outcome": "computer",
+      "rounds": 232,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 94,
+      "outcome": "computer",
+      "rounds": 150,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 95,
+      "outcome": "computer",
+      "rounds": 98,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 96,
+      "outcome": "computer",
+      "rounds": 110,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 97,
+      "outcome": "human",
+      "rounds": 93,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 98,
+      "outcome": "computer",
+      "rounds": 297,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 99,
+      "outcome": "human",
+      "rounds": 164,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 100,
+      "outcome": "human",
+      "rounds": 158,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 14
+    },
+    {
+      "seed": 101,
+      "outcome": "computer",
+      "rounds": 183,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 102,
+      "outcome": "human",
+      "rounds": 94,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 103,
+      "outcome": "computer",
+      "rounds": 32,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 104,
+      "outcome": "human",
+      "rounds": 254,
+      "wars": 19,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 105,
+      "outcome": "computer",
+      "rounds": 182,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 106,
+      "outcome": "computer",
+      "rounds": 206,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 107,
+      "outcome": "computer",
+      "rounds": 368,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 108,
+      "outcome": "human",
+      "rounds": 143,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 109,
+      "outcome": "human",
+      "rounds": 202,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 110,
+      "outcome": "human",
+      "rounds": 66,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 111,
+      "outcome": "human",
+      "rounds": 160,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 112,
+      "outcome": "computer",
+      "rounds": 28,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 113,
+      "outcome": "computer",
+      "rounds": 146,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 114,
+      "outcome": "computer",
+      "rounds": 348,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 115,
+      "outcome": "human",
+      "rounds": 318,
+      "wars": 24,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 116,
+      "outcome": "computer",
+      "rounds": 32,
+      "wars": 2,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 117,
+      "outcome": "human",
+      "rounds": 184,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 118,
+      "outcome": "human",
+      "rounds": 138,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 119,
+      "outcome": "human",
+      "rounds": 34,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 120,
+      "outcome": "computer",
+      "rounds": 120,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 121,
+      "outcome": "computer",
+      "rounds": 174,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 122,
+      "outcome": "computer",
+      "rounds": 286,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 123,
+      "outcome": "computer",
+      "rounds": 92,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 124,
+      "outcome": "human",
+      "rounds": 464,
+      "wars": 38,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 125,
+      "outcome": "human",
+      "rounds": 106,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 126,
+      "outcome": "human",
+      "rounds": 54,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 127,
+      "outcome": "human",
+      "rounds": 195,
+      "wars": 14,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 128,
+      "outcome": "computer",
+      "rounds": 66,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 129,
+      "outcome": "human",
+      "rounds": 486,
+      "wars": 30,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 130,
+      "outcome": "human",
+      "rounds": 76,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 131,
+      "outcome": "computer",
+      "rounds": 42,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 132,
+      "outcome": "human",
+      "rounds": 159,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 12
+    },
+    {
+      "seed": 133,
+      "outcome": "human",
+      "rounds": 256,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 134,
+      "outcome": "computer",
+      "rounds": 574,
+      "wars": 47,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 135,
+      "outcome": "computer",
+      "rounds": 167,
+      "wars": 19,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 136,
+      "outcome": "human",
+      "rounds": 167,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 137,
+      "outcome": "computer",
+      "rounds": 49,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 138,
+      "outcome": "computer",
+      "rounds": 84,
+      "wars": 2,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 139,
+      "outcome": "computer",
+      "rounds": 64,
+      "wars": 11,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 140,
+      "outcome": "computer",
+      "rounds": 83,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 141,
+      "outcome": "computer",
+      "rounds": 368,
+      "wars": 27,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 142,
+      "outcome": "human",
+      "rounds": 112,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 143,
+      "outcome": "human",
+      "rounds": 52,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 144,
+      "outcome": "human",
+      "rounds": 40,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 145,
+      "outcome": "computer",
+      "rounds": 134,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 146,
+      "outcome": "human",
+      "rounds": 350,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 147,
+      "outcome": "computer",
+      "rounds": 99,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 148,
+      "outcome": "human",
+      "rounds": 359,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 149,
+      "outcome": "human",
+      "rounds": 86,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 150,
+      "outcome": "computer",
+      "rounds": 160,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 151,
+      "outcome": "computer",
+      "rounds": 133,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 152,
+      "outcome": "computer",
+      "rounds": 50,
+      "wars": 2,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 153,
+      "outcome": "computer",
+      "rounds": 127,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 12
+    },
+    {
+      "seed": 154,
+      "outcome": "computer",
+      "rounds": 474,
+      "wars": 36,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 155,
+      "outcome": "human",
+      "rounds": 148,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 156,
+      "outcome": "computer",
+      "rounds": 114,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 157,
+      "outcome": "computer",
+      "rounds": 182,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 158,
+      "outcome": "human",
+      "rounds": 34,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 159,
+      "outcome": "computer",
+      "rounds": 257,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 160,
+      "outcome": "human",
+      "rounds": 142,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 161,
+      "outcome": "human",
+      "rounds": 353,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 162,
+      "outcome": "computer",
+      "rounds": 163,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 163,
+      "outcome": "human",
+      "rounds": 102,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 164,
+      "outcome": "computer",
+      "rounds": 120,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 165,
+      "outcome": "human",
+      "rounds": 26,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 166,
+      "outcome": "human",
+      "rounds": 56,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 167,
+      "outcome": "human",
+      "rounds": 99,
+      "wars": 4,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 168,
+      "outcome": "computer",
+      "rounds": 55,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 169,
+      "outcome": "computer",
+      "rounds": 64,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 170,
+      "outcome": "human",
+      "rounds": 125,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 171,
+      "outcome": "human",
+      "rounds": 74,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 172,
+      "outcome": "computer",
+      "rounds": 112,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 173,
+      "outcome": "computer",
+      "rounds": 176,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 174,
+      "outcome": "human",
+      "rounds": 236,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 175,
+      "outcome": "human",
+      "rounds": 60,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 176,
+      "outcome": "computer",
+      "rounds": 262,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 177,
+      "outcome": "computer",
+      "rounds": 356,
+      "wars": 24,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 178,
+      "outcome": "computer",
+      "rounds": 40,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 179,
+      "outcome": "computer",
+      "rounds": 105,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 180,
+      "outcome": "computer",
+      "rounds": 630,
+      "wars": 50,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 181,
+      "outcome": "computer",
+      "rounds": 114,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 182,
+      "outcome": "computer",
+      "rounds": 82,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 183,
+      "outcome": "computer",
+      "rounds": 56,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 184,
+      "outcome": "human",
+      "rounds": 706,
+      "wars": 40,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 185,
+      "outcome": "human",
+      "rounds": 55,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 16
+    },
+    {
+      "seed": 186,
+      "outcome": "human",
+      "rounds": 274,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 187,
+      "outcome": "computer",
+      "rounds": 389,
+      "wars": 29,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 188,
+      "outcome": "computer",
+      "rounds": 330,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 189,
+      "outcome": "human",
+      "rounds": 508,
+      "wars": 35,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 190,
+      "outcome": "computer",
+      "rounds": 60,
+      "wars": 2,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 191,
+      "outcome": "human",
+      "rounds": 142,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 192,
+      "outcome": "computer",
+      "rounds": 296,
+      "wars": 26,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 193,
+      "outcome": "human",
+      "rounds": 178,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 194,
+      "outcome": "computer",
+      "rounds": 80,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 195,
+      "outcome": "human",
+      "rounds": 420,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 196,
+      "outcome": "computer",
+      "rounds": 98,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 197,
+      "outcome": "human",
+      "rounds": 162,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 198,
+      "outcome": "human",
+      "rounds": 176,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 199,
+      "outcome": "human",
+      "rounds": 77,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 200,
+      "outcome": "computer",
+      "rounds": 158,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 201,
+      "outcome": "computer",
+      "rounds": 250,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 202,
+      "outcome": "computer",
+      "rounds": 210,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 203,
+      "outcome": "computer",
+      "rounds": 196,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 204,
+      "outcome": "human",
+      "rounds": 303,
+      "wars": 24,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 205,
+      "outcome": "human",
+      "rounds": 101,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 12
+    },
+    {
+      "seed": 206,
+      "outcome": "human",
+      "rounds": 174,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 207,
+      "outcome": "human",
+      "rounds": 90,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 208,
+      "outcome": "human",
+      "rounds": 88,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 209,
+      "outcome": "human",
+      "rounds": 88,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 210,
+      "outcome": "computer",
+      "rounds": 308,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 211,
+      "outcome": "human",
+      "rounds": 90,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 212,
+      "outcome": "computer",
+      "rounds": 420,
+      "wars": 29,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 213,
+      "outcome": "computer",
+      "rounds": 346,
+      "wars": 34,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 214,
+      "outcome": "computer",
+      "rounds": 292,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 215,
+      "outcome": "human",
+      "rounds": 248,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 216,
+      "outcome": "human",
+      "rounds": 156,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 217,
+      "outcome": "human",
+      "rounds": 49,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 218,
+      "outcome": "human",
+      "rounds": 66,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 219,
+      "outcome": "human",
+      "rounds": 33,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 220,
+      "outcome": "computer",
+      "rounds": 168,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 221,
+      "outcome": "human",
+      "rounds": 102,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 222,
+      "outcome": "computer",
+      "rounds": 60,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 223,
+      "outcome": "human",
+      "rounds": 110,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 224,
+      "outcome": "computer",
+      "rounds": 198,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 225,
+      "outcome": "computer",
+      "rounds": 176,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 226,
+      "outcome": "human",
+      "rounds": 96,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 227,
+      "outcome": "computer",
+      "rounds": 77,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 228,
+      "outcome": "computer",
+      "rounds": 58,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 229,
+      "outcome": "human",
+      "rounds": 184,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 230,
+      "outcome": "computer",
+      "rounds": 93,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 231,
+      "outcome": "human",
+      "rounds": 119,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 16
+    },
+    {
+      "seed": 232,
+      "outcome": "computer",
+      "rounds": 112,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 233,
+      "outcome": "human",
+      "rounds": 853,
+      "wars": 55,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 234,
+      "outcome": "computer",
+      "rounds": 256,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 235,
+      "outcome": "computer",
+      "rounds": 165,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 236,
+      "outcome": "computer",
+      "rounds": 49,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 237,
+      "outcome": "human",
+      "rounds": 100,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 238,
+      "outcome": "computer",
+      "rounds": 80,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 239,
+      "outcome": "human",
+      "rounds": 274,
+      "wars": 16,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 240,
+      "outcome": "computer",
+      "rounds": 225,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 241,
+      "outcome": "computer",
+      "rounds": 70,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 242,
+      "outcome": "human",
+      "rounds": 143,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 243,
+      "outcome": "human",
+      "rounds": 123,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 244,
+      "outcome": "human",
+      "rounds": 216,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 245,
+      "outcome": "human",
+      "rounds": 202,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 246,
+      "outcome": "human",
+      "rounds": 166,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 247,
+      "outcome": "human",
+      "rounds": 158,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 248,
+      "outcome": "human",
+      "rounds": 162,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 249,
+      "outcome": "computer",
+      "rounds": 102,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 250,
+      "outcome": "computer",
+      "rounds": 126,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 251,
+      "outcome": "computer",
+      "rounds": 180,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 252,
+      "outcome": "computer",
+      "rounds": 210,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 253,
+      "outcome": "computer",
+      "rounds": 175,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 254,
+      "outcome": "computer",
+      "rounds": 266,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 255,
+      "outcome": "human",
+      "rounds": 141,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 256,
+      "outcome": "human",
+      "rounds": 134,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 257,
+      "outcome": "computer",
+      "rounds": 122,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 258,
+      "outcome": "human",
+      "rounds": 224,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 259,
+      "outcome": "human",
+      "rounds": 78,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 260,
+      "outcome": "computer",
+      "rounds": 66,
+      "wars": 0,
+      "twists": 0,
+      "biggest": 2
+    },
+    {
+      "seed": 261,
+      "outcome": "computer",
+      "rounds": 40,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 262,
+      "outcome": "computer",
+      "rounds": 476,
+      "wars": 40,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 263,
+      "outcome": "computer",
+      "rounds": 106,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 264,
+      "outcome": "computer",
+      "rounds": 142,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 265,
+      "outcome": "computer",
+      "rounds": 196,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 266,
+      "outcome": "human",
+      "rounds": 174,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 267,
+      "outcome": "human",
+      "rounds": 172,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 268,
+      "outcome": "human",
+      "rounds": 178,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 269,
+      "outcome": "computer",
+      "rounds": 69,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 270,
+      "outcome": "human",
+      "rounds": 70,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 271,
+      "outcome": "human",
+      "rounds": 655,
+      "wars": 46,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 272,
+      "outcome": "computer",
+      "rounds": 112,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 273,
+      "outcome": "human",
+      "rounds": 748,
+      "wars": 53,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 274,
+      "outcome": "human",
+      "rounds": 252,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 275,
+      "outcome": "human",
+      "rounds": 83,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 276,
+      "outcome": "computer",
+      "rounds": 88,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 277,
+      "outcome": "human",
+      "rounds": 256,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 278,
+      "outcome": "computer",
+      "rounds": 225,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 279,
+      "outcome": "human",
+      "rounds": 244,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 280,
+      "outcome": "human",
+      "rounds": 182,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 281,
+      "outcome": "human",
+      "rounds": 204,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 282,
+      "outcome": "human",
+      "rounds": 92,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 283,
+      "outcome": "computer",
+      "rounds": 114,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 284,
+      "outcome": "computer",
+      "rounds": 90,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 285,
+      "outcome": "human",
+      "rounds": 104,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 286,
+      "outcome": "computer",
+      "rounds": 32,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 14
+    },
+    {
+      "seed": 287,
+      "outcome": "computer",
+      "rounds": 282,
+      "wars": 24,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 288,
+      "outcome": "human",
+      "rounds": 84,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 289,
+      "outcome": "human",
+      "rounds": 436,
+      "wars": 29,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 290,
+      "outcome": "human",
+      "rounds": 54,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 291,
+      "outcome": "human",
+      "rounds": 345,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 292,
+      "outcome": "computer",
+      "rounds": 9,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 293,
+      "outcome": "human",
+      "rounds": 230,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 294,
+      "outcome": "computer",
+      "rounds": 94,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 295,
+      "outcome": "human",
+      "rounds": 56,
+      "wars": 2,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 296,
+      "outcome": "human",
+      "rounds": 152,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 297,
+      "outcome": "human",
+      "rounds": 186,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 298,
+      "outcome": "human",
+      "rounds": 38,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 299,
+      "outcome": "human",
+      "rounds": 67,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 300,
+      "outcome": "computer",
+      "rounds": 98,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 301,
+      "outcome": "computer",
+      "rounds": 100,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 302,
+      "outcome": "human",
+      "rounds": 296,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 303,
+      "outcome": "human",
+      "rounds": 236,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 304,
+      "outcome": "human",
+      "rounds": 177,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 305,
+      "outcome": "computer",
+      "rounds": 74,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 306,
+      "outcome": "human",
+      "rounds": 120,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 307,
+      "outcome": "human",
+      "rounds": 138,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 308,
+      "outcome": "computer",
+      "rounds": 104,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 309,
+      "outcome": "computer",
+      "rounds": 224,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 310,
+      "outcome": "human",
+      "rounds": 290,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 311,
+      "outcome": "human",
+      "rounds": 36,
+      "wars": 1,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 312,
+      "outcome": "human",
+      "rounds": 247,
+      "wars": 19,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 313,
+      "outcome": "human",
+      "rounds": 256,
+      "wars": 19,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 314,
+      "outcome": "human",
+      "rounds": 168,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 315,
+      "outcome": "human",
+      "rounds": 132,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 316,
+      "outcome": "computer",
+      "rounds": 138,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 317,
+      "outcome": "human",
+      "rounds": 232,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 14
+    },
+    {
+      "seed": 318,
+      "outcome": "computer",
+      "rounds": 107,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 319,
+      "outcome": "human",
+      "rounds": 78,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 320,
+      "outcome": "human",
+      "rounds": 125,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 321,
+      "outcome": "human",
+      "rounds": 142,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 322,
+      "outcome": "computer",
+      "rounds": 221,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 323,
+      "outcome": "computer",
+      "rounds": 150,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 324,
+      "outcome": "computer",
+      "rounds": 60,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 325,
+      "outcome": "computer",
+      "rounds": 397,
+      "wars": 30,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 326,
+      "outcome": "human",
+      "rounds": 327,
+      "wars": 35,
+      "twists": 0,
+      "biggest": 34
+    },
+    {
+      "seed": 327,
+      "outcome": "computer",
+      "rounds": 213,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 328,
+      "outcome": "human",
+      "rounds": 70,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 22
+    },
+    {
+      "seed": 329,
+      "outcome": "human",
+      "rounds": 250,
+      "wars": 24,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 330,
+      "outcome": "computer",
+      "rounds": 396,
+      "wars": 26,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 331,
+      "outcome": "computer",
+      "rounds": 299,
+      "wars": 24,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 332,
+      "outcome": "computer",
+      "rounds": 180,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 333,
+      "outcome": "computer",
+      "rounds": 49,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 334,
+      "outcome": "computer",
+      "rounds": 118,
+      "wars": 9,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 335,
+      "outcome": "computer",
+      "rounds": 104,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 336,
+      "outcome": "human",
+      "rounds": 86,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 337,
+      "outcome": "human",
+      "rounds": 146,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 338,
+      "outcome": "computer",
+      "rounds": 450,
+      "wars": 36,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 339,
+      "outcome": "computer",
+      "rounds": 56,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 340,
+      "outcome": "computer",
+      "rounds": 124,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 341,
+      "outcome": "human",
+      "rounds": 65,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 342,
+      "outcome": "human",
+      "rounds": 227,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 343,
+      "outcome": "human",
+      "rounds": 166,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 344,
+      "outcome": "computer",
+      "rounds": 174,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 22
+    },
+    {
+      "seed": 345,
+      "outcome": "computer",
+      "rounds": 68,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 346,
+      "outcome": "computer",
+      "rounds": 162,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 347,
+      "outcome": "computer",
+      "rounds": 170,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 348,
+      "outcome": "human",
+      "rounds": 312,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 349,
+      "outcome": "computer",
+      "rounds": 71,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 350,
+      "outcome": "human",
+      "rounds": 47,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 351,
+      "outcome": "computer",
+      "rounds": 156,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 352,
+      "outcome": "computer",
+      "rounds": 350,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 353,
+      "outcome": "computer",
+      "rounds": 66,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 354,
+      "outcome": "human",
+      "rounds": 166,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 355,
+      "outcome": "human",
+      "rounds": 70,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 356,
+      "outcome": "human",
+      "rounds": 78,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 357,
+      "outcome": "computer",
+      "rounds": 185,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 358,
+      "outcome": "human",
+      "rounds": 180,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 359,
+      "outcome": "human",
+      "rounds": 56,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 360,
+      "outcome": "computer",
+      "rounds": 156,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 361,
+      "outcome": "computer",
+      "rounds": 125,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 362,
+      "outcome": "human",
+      "rounds": 54,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 363,
+      "outcome": "computer",
+      "rounds": 138,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 364,
+      "outcome": "computer",
+      "rounds": 345,
+      "wars": 32,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 365,
+      "outcome": "computer",
+      "rounds": 422,
+      "wars": 26,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 366,
+      "outcome": "computer",
+      "rounds": 71,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 20
+    },
+    {
+      "seed": 367,
+      "outcome": "human",
+      "rounds": 415,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 368,
+      "outcome": "computer",
+      "rounds": 100,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 369,
+      "outcome": "computer",
+      "rounds": 132,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 370,
+      "outcome": "computer",
+      "rounds": 60,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 371,
+      "outcome": "human",
+      "rounds": 241,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 372,
+      "outcome": "computer",
+      "rounds": 62,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 373,
+      "outcome": "computer",
+      "rounds": 180,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 374,
+      "outcome": "computer",
+      "rounds": 98,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 375,
+      "outcome": "human",
+      "rounds": 476,
+      "wars": 38,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 376,
+      "outcome": "computer",
+      "rounds": 56,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 377,
+      "outcome": "human",
+      "rounds": 174,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 378,
+      "outcome": "human",
+      "rounds": 78,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 379,
+      "outcome": "human",
+      "rounds": 137,
+      "wars": 3,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 380,
+      "outcome": "human",
+      "rounds": 554,
+      "wars": 39,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 381,
+      "outcome": "human",
+      "rounds": 217,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 382,
+      "outcome": "human",
+      "rounds": 322,
+      "wars": 25,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 383,
+      "outcome": "human",
+      "rounds": 60,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 384,
+      "outcome": "computer",
+      "rounds": 192,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 385,
+      "outcome": "computer",
+      "rounds": 188,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 386,
+      "outcome": "computer",
+      "rounds": 200,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 387,
+      "outcome": "human",
+      "rounds": 44,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 388,
+      "outcome": "computer",
+      "rounds": 100,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 389,
+      "outcome": "human",
+      "rounds": 98,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 390,
+      "outcome": "computer",
+      "rounds": 292,
+      "wars": 25,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 391,
+      "outcome": "computer",
+      "rounds": 186,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 392,
+      "outcome": "computer",
+      "rounds": 348,
+      "wars": 28,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 393,
+      "outcome": "computer",
+      "rounds": 139,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 394,
+      "outcome": "computer",
+      "rounds": 262,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 395,
+      "outcome": "computer",
+      "rounds": 182,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 396,
+      "outcome": "human",
+      "rounds": 524,
+      "wars": 34,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 397,
+      "outcome": "human",
+      "rounds": 208,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 398,
+      "outcome": "human",
+      "rounds": 279,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 399,
+      "outcome": "computer",
+      "rounds": 34,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 400,
+      "outcome": "computer",
+      "rounds": 94,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 401,
+      "outcome": "human",
+      "rounds": 252,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 402,
+      "outcome": "human",
+      "rounds": 255,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 403,
+      "outcome": "computer",
+      "rounds": 196,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 404,
+      "outcome": "human",
+      "rounds": 462,
+      "wars": 40,
+      "twists": 2,
+      "biggest": 18
+    },
+    {
+      "seed": 405,
+      "outcome": "human",
+      "rounds": 66,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 406,
+      "outcome": "computer",
+      "rounds": 241,
+      "wars": 16,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 407,
+      "outcome": "human",
+      "rounds": 214,
+      "wars": 24,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 408,
+      "outcome": "human",
+      "rounds": 44,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 409,
+      "outcome": "computer",
+      "rounds": 56,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 410,
+      "outcome": "computer",
+      "rounds": 51,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 411,
+      "outcome": "human",
+      "rounds": 151,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 412,
+      "outcome": "human",
+      "rounds": 64,
+      "wars": 7,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 413,
+      "outcome": "computer",
+      "rounds": 142,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 414,
+      "outcome": "computer",
+      "rounds": 234,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 415,
+      "outcome": "human",
+      "rounds": 72,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 416,
+      "outcome": "computer",
+      "rounds": 96,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 417,
+      "outcome": "human",
+      "rounds": 138,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 418,
+      "outcome": "computer",
+      "rounds": 266,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 16
+    },
+    {
+      "seed": 419,
+      "outcome": "computer",
+      "rounds": 135,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 420,
+      "outcome": "computer",
+      "rounds": 228,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 421,
+      "outcome": "human",
+      "rounds": 132,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 422,
+      "outcome": "computer",
+      "rounds": 178,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 423,
+      "outcome": "computer",
+      "rounds": 512,
+      "wars": 33,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 424,
+      "outcome": "computer",
+      "rounds": 101,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 425,
+      "outcome": "computer",
+      "rounds": 370,
+      "wars": 26,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 426,
+      "outcome": "computer",
+      "rounds": 114,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 427,
+      "outcome": "human",
+      "rounds": 220,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 428,
+      "outcome": "computer",
+      "rounds": 248,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 429,
+      "outcome": "human",
+      "rounds": 94,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 430,
+      "outcome": "computer",
+      "rounds": 91,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 431,
+      "outcome": "human",
+      "rounds": 43,
+      "wars": 7,
+      "twists": 2,
+      "biggest": 10
+    },
+    {
+      "seed": 432,
+      "outcome": "computer",
+      "rounds": 88,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 433,
+      "outcome": "human",
+      "rounds": 261,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 434,
+      "outcome": "human",
+      "rounds": 136,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 435,
+      "outcome": "human",
+      "rounds": 197,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 436,
+      "outcome": "computer",
+      "rounds": 216,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 437,
+      "outcome": "computer",
+      "rounds": 98,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 438,
+      "outcome": "human",
+      "rounds": 133,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 439,
+      "outcome": "human",
+      "rounds": 98,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 440,
+      "outcome": "human",
+      "rounds": 88,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 441,
+      "outcome": "computer",
+      "rounds": 160,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 442,
+      "outcome": "human",
+      "rounds": 54,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 443,
+      "outcome": "computer",
+      "rounds": 54,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 444,
+      "outcome": "computer",
+      "rounds": 222,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 445,
+      "outcome": "human",
+      "rounds": 166,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 446,
+      "outcome": "computer",
+      "rounds": 251,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 447,
+      "outcome": "computer",
+      "rounds": 130,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 448,
+      "outcome": "computer",
+      "rounds": 56,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 449,
+      "outcome": "computer",
+      "rounds": 352,
+      "wars": 28,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 450,
+      "outcome": "human",
+      "rounds": 286,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 451,
+      "outcome": "computer",
+      "rounds": 514,
+      "wars": 38,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 452,
+      "outcome": "human",
+      "rounds": 76,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 453,
+      "outcome": "computer",
+      "rounds": 226,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 454,
+      "outcome": "computer",
+      "rounds": 130,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 455,
+      "outcome": "human",
+      "rounds": 191,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 456,
+      "outcome": "human",
+      "rounds": 22,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 457,
+      "outcome": "human",
+      "rounds": 30,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 458,
+      "outcome": "computer",
+      "rounds": 40,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 459,
+      "outcome": "computer",
+      "rounds": 250,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 12
+    },
+    {
+      "seed": 460,
+      "outcome": "computer",
+      "rounds": 396,
+      "wars": 26,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 461,
+      "outcome": "computer",
+      "rounds": 108,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 462,
+      "outcome": "human",
+      "rounds": 101,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 463,
+      "outcome": "human",
+      "rounds": 114,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 464,
+      "outcome": "human",
+      "rounds": 151,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 465,
+      "outcome": "computer",
+      "rounds": 220,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 466,
+      "outcome": "human",
+      "rounds": 146,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 467,
+      "outcome": "human",
+      "rounds": 126,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 468,
+      "outcome": "computer",
+      "rounds": 148,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 469,
+      "outcome": "human",
+      "rounds": 52,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 470,
+      "outcome": "computer",
+      "rounds": 293,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 471,
+      "outcome": "computer",
+      "rounds": 196,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 472,
+      "outcome": "computer",
+      "rounds": 98,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 473,
+      "outcome": "computer",
+      "rounds": 265,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 474,
+      "outcome": "human",
+      "rounds": 82,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 475,
+      "outcome": "human",
+      "rounds": 170,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 476,
+      "outcome": "human",
+      "rounds": 102,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 477,
+      "outcome": "human",
+      "rounds": 616,
+      "wars": 35,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 478,
+      "outcome": "human",
+      "rounds": 260,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 479,
+      "outcome": "human",
+      "rounds": 374,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 480,
+      "outcome": "computer",
+      "rounds": 42,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 481,
+      "outcome": "computer",
+      "rounds": 426,
+      "wars": 28,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 482,
+      "outcome": "human",
+      "rounds": 80,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 483,
+      "outcome": "computer",
+      "rounds": 81,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 484,
+      "outcome": "computer",
+      "rounds": 298,
+      "wars": 24,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 485,
+      "outcome": "human",
+      "rounds": 304,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 486,
+      "outcome": "human",
+      "rounds": 292,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 487,
+      "outcome": "human",
+      "rounds": 704,
+      "wars": 41,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 488,
+      "outcome": "computer",
+      "rounds": 232,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 489,
+      "outcome": "computer",
+      "rounds": 86,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 490,
+      "outcome": "human",
+      "rounds": 367,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 491,
+      "outcome": "computer",
+      "rounds": 198,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 492,
+      "outcome": "human",
+      "rounds": 81,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 493,
+      "outcome": "computer",
+      "rounds": 259,
+      "wars": 27,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 494,
+      "outcome": "human",
+      "rounds": 282,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 495,
+      "outcome": "computer",
+      "rounds": 72,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 496,
+      "outcome": "human",
+      "rounds": 195,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 497,
+      "outcome": "computer",
+      "rounds": 275,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 498,
+      "outcome": "computer",
+      "rounds": 318,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 499,
+      "outcome": "computer",
+      "rounds": 60,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 500,
+      "outcome": "human",
+      "rounds": 236,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 501,
+      "outcome": "computer",
+      "rounds": 461,
+      "wars": 40,
+      "twists": 1,
+      "biggest": 26
+    },
+    {
+      "seed": 502,
+      "outcome": "computer",
+      "rounds": 271,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 503,
+      "outcome": "human",
+      "rounds": 352,
+      "wars": 28,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 504,
+      "outcome": "human",
+      "rounds": 335,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 505,
+      "outcome": "computer",
+      "rounds": 112,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 506,
+      "outcome": "human",
+      "rounds": 104,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 507,
+      "outcome": "computer",
+      "rounds": 74,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 508,
+      "outcome": "human",
+      "rounds": 287,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 509,
+      "outcome": "human",
+      "rounds": 92,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 510,
+      "outcome": "human",
+      "rounds": 154,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 511,
+      "outcome": "computer",
+      "rounds": 270,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 512,
+      "outcome": "human",
+      "rounds": 188,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 513,
+      "outcome": "computer",
+      "rounds": 34,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 514,
+      "outcome": "human",
+      "rounds": 236,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 515,
+      "outcome": "human",
+      "rounds": 40,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 516,
+      "outcome": "computer",
+      "rounds": 163,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 517,
+      "outcome": "human",
+      "rounds": 168,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 518,
+      "outcome": "computer",
+      "rounds": 134,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 519,
+      "outcome": "computer",
+      "rounds": 105,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 520,
+      "outcome": "computer",
+      "rounds": 522,
+      "wars": 32,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 521,
+      "outcome": "human",
+      "rounds": 118,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 522,
+      "outcome": "human",
+      "rounds": 320,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 523,
+      "outcome": "computer",
+      "rounds": 648,
+      "wars": 51,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 524,
+      "outcome": "computer",
+      "rounds": 262,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 525,
+      "outcome": "human",
+      "rounds": 50,
+      "wars": 1,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 526,
+      "outcome": "computer",
+      "rounds": 236,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 527,
+      "outcome": "computer",
+      "rounds": 350,
+      "wars": 27,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 528,
+      "outcome": "computer",
+      "rounds": 68,
+      "wars": 2,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 529,
+      "outcome": "human",
+      "rounds": 58,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 530,
+      "outcome": "human",
+      "rounds": 127,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 531,
+      "outcome": "human",
+      "rounds": 490,
+      "wars": 37,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 532,
+      "outcome": "human",
+      "rounds": 34,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 533,
+      "outcome": "human",
+      "rounds": 112,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 534,
+      "outcome": "computer",
+      "rounds": 197,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 535,
+      "outcome": "computer",
+      "rounds": 76,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 536,
+      "outcome": "computer",
+      "rounds": 70,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 537,
+      "outcome": "computer",
+      "rounds": 68,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 538,
+      "outcome": "computer",
+      "rounds": 226,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 539,
+      "outcome": "computer",
+      "rounds": 60,
+      "wars": 1,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 540,
+      "outcome": "computer",
+      "rounds": 268,
+      "wars": 19,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 541,
+      "outcome": "human",
+      "rounds": 216,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 542,
+      "outcome": "computer",
+      "rounds": 114,
+      "wars": 7,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 543,
+      "outcome": "human",
+      "rounds": 54,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 544,
+      "outcome": "computer",
+      "rounds": 160,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 545,
+      "outcome": "human",
+      "rounds": 429,
+      "wars": 31,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 546,
+      "outcome": "human",
+      "rounds": 291,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 547,
+      "outcome": "computer",
+      "rounds": 184,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 548,
+      "outcome": "computer",
+      "rounds": 64,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 549,
+      "outcome": "computer",
+      "rounds": 74,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 550,
+      "outcome": "computer",
+      "rounds": 94,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 551,
+      "outcome": "computer",
+      "rounds": 65,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 552,
+      "outcome": "computer",
+      "rounds": 46,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 553,
+      "outcome": "computer",
+      "rounds": 117,
+      "wars": 7,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 554,
+      "outcome": "computer",
+      "rounds": 86,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 555,
+      "outcome": "human",
+      "rounds": 173,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 556,
+      "outcome": "computer",
+      "rounds": 89,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 557,
+      "outcome": "computer",
+      "rounds": 224,
+      "wars": 26,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 558,
+      "outcome": "computer",
+      "rounds": 682,
+      "wars": 41,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 559,
+      "outcome": "computer",
+      "rounds": 119,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 560,
+      "outcome": "human",
+      "rounds": 118,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 561,
+      "outcome": "human",
+      "rounds": 186,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 562,
+      "outcome": "computer",
+      "rounds": 76,
+      "wars": 9,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 563,
+      "outcome": "human",
+      "rounds": 154,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 564,
+      "outcome": "computer",
+      "rounds": 48,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 14
+    },
+    {
+      "seed": 565,
+      "outcome": "computer",
+      "rounds": 520,
+      "wars": 45,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 566,
+      "outcome": "human",
+      "rounds": 386,
+      "wars": 29,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 567,
+      "outcome": "computer",
+      "rounds": 84,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 568,
+      "outcome": "human",
+      "rounds": 158,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 569,
+      "outcome": "human",
+      "rounds": 536,
+      "wars": 35,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 570,
+      "outcome": "human",
+      "rounds": 252,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 571,
+      "outcome": "human",
+      "rounds": 72,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 572,
+      "outcome": "computer",
+      "rounds": 204,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 573,
+      "outcome": "computer",
+      "rounds": 535,
+      "wars": 41,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 574,
+      "outcome": "human",
+      "rounds": 85,
+      "wars": 2,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 575,
+      "outcome": "computer",
+      "rounds": 356,
+      "wars": 31,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 576,
+      "outcome": "computer",
+      "rounds": 874,
+      "wars": 54,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 577,
+      "outcome": "human",
+      "rounds": 186,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 578,
+      "outcome": "human",
+      "rounds": 127,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 579,
+      "outcome": "computer",
+      "rounds": 206,
+      "wars": 11,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 580,
+      "outcome": "human",
+      "rounds": 188,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 581,
+      "outcome": "human",
+      "rounds": 146,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 582,
+      "outcome": "human",
+      "rounds": 142,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 583,
+      "outcome": "human",
+      "rounds": 150,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 584,
+      "outcome": "human",
+      "rounds": 63,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 585,
+      "outcome": "computer",
+      "rounds": 148,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 586,
+      "outcome": "computer",
+      "rounds": 137,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 24
+    },
+    {
+      "seed": 587,
+      "outcome": "computer",
+      "rounds": 183,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 588,
+      "outcome": "computer",
+      "rounds": 84,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 589,
+      "outcome": "computer",
+      "rounds": 79,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 590,
+      "outcome": "computer",
+      "rounds": 62,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 591,
+      "outcome": "human",
+      "rounds": 182,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 592,
+      "outcome": "human",
+      "rounds": 545,
+      "wars": 36,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 593,
+      "outcome": "computer",
+      "rounds": 262,
+      "wars": 26,
+      "twists": 0,
+      "biggest": 34
+    },
+    {
+      "seed": 594,
+      "outcome": "human",
+      "rounds": 206,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 595,
+      "outcome": "human",
+      "rounds": 380,
+      "wars": 33,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 596,
+      "outcome": "computer",
+      "rounds": 115,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 597,
+      "outcome": "computer",
+      "rounds": 338,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 598,
+      "outcome": "human",
+      "rounds": 157,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 599,
+      "outcome": "computer",
+      "rounds": 499,
+      "wars": 29,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 600,
+      "outcome": "human",
+      "rounds": 316,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 601,
+      "outcome": "human",
+      "rounds": 619,
+      "wars": 49,
+      "twists": 2,
+      "biggest": 18
+    },
+    {
+      "seed": 602,
+      "outcome": "human",
+      "rounds": 264,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 603,
+      "outcome": "computer",
+      "rounds": 56,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 604,
+      "outcome": "computer",
+      "rounds": 296,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 605,
+      "outcome": "human",
+      "rounds": 378,
+      "wars": 30,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 606,
+      "outcome": "human",
+      "rounds": 75,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 12
+    },
+    {
+      "seed": 607,
+      "outcome": "human",
+      "rounds": 260,
+      "wars": 24,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 608,
+      "outcome": "computer",
+      "rounds": 69,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 609,
+      "outcome": "computer",
+      "rounds": 322,
+      "wars": 24,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 610,
+      "outcome": "human",
+      "rounds": 54,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 611,
+      "outcome": "computer",
+      "rounds": 64,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 612,
+      "outcome": "human",
+      "rounds": 73,
+      "wars": 5,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 613,
+      "outcome": "human",
+      "rounds": 162,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 614,
+      "outcome": "computer",
+      "rounds": 322,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 615,
+      "outcome": "human",
+      "rounds": 88,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 616,
+      "outcome": "human",
+      "rounds": 395,
+      "wars": 32,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 617,
+      "outcome": "computer",
+      "rounds": 170,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 618,
+      "outcome": "human",
+      "rounds": 318,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 619,
+      "outcome": "human",
+      "rounds": 62,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 620,
+      "outcome": "human",
+      "rounds": 414,
+      "wars": 29,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 621,
+      "outcome": "computer",
+      "rounds": 154,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 622,
+      "outcome": "human",
+      "rounds": 107,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 623,
+      "outcome": "computer",
+      "rounds": 317,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 624,
+      "outcome": "computer",
+      "rounds": 337,
+      "wars": 26,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 625,
+      "outcome": "computer",
+      "rounds": 298,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 626,
+      "outcome": "computer",
+      "rounds": 258,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 627,
+      "outcome": "human",
+      "rounds": 82,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 628,
+      "outcome": "computer",
+      "rounds": 258,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 629,
+      "outcome": "computer",
+      "rounds": 55,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 630,
+      "outcome": "human",
+      "rounds": 110,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 631,
+      "outcome": "human",
+      "rounds": 127,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 632,
+      "outcome": "human",
+      "rounds": 70,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 633,
+      "outcome": "human",
+      "rounds": 168,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 634,
+      "outcome": "human",
+      "rounds": 114,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 635,
+      "outcome": "human",
+      "rounds": 184,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 636,
+      "outcome": "computer",
+      "rounds": 138,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 637,
+      "outcome": "computer",
+      "rounds": 133,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 638,
+      "outcome": "human",
+      "rounds": 371,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 639,
+      "outcome": "computer",
+      "rounds": 200,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 640,
+      "outcome": "human",
+      "rounds": 195,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 641,
+      "outcome": "computer",
+      "rounds": 386,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 642,
+      "outcome": "computer",
+      "rounds": 258,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 643,
+      "outcome": "human",
+      "rounds": 39,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 644,
+      "outcome": "human",
+      "rounds": 84,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 645,
+      "outcome": "human",
+      "rounds": 114,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 646,
+      "outcome": "human",
+      "rounds": 300,
+      "wars": 25,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 647,
+      "outcome": "computer",
+      "rounds": 148,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 648,
+      "outcome": "human",
+      "rounds": 218,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 649,
+      "outcome": "computer",
+      "rounds": 230,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 650,
+      "outcome": "computer",
+      "rounds": 210,
+      "wars": 14,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 651,
+      "outcome": "human",
+      "rounds": 268,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 652,
+      "outcome": "computer",
+      "rounds": 141,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 653,
+      "outcome": "computer",
+      "rounds": 561,
+      "wars": 43,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 654,
+      "outcome": "computer",
+      "rounds": 426,
+      "wars": 25,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 655,
+      "outcome": "computer",
+      "rounds": 38,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 14
+    },
+    {
+      "seed": 656,
+      "outcome": "human",
+      "rounds": 49,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 657,
+      "outcome": "human",
+      "rounds": 161,
+      "wars": 9,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 658,
+      "outcome": "human",
+      "rounds": 84,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 659,
+      "outcome": "human",
+      "rounds": 357,
+      "wars": 30,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 660,
+      "outcome": "computer",
+      "rounds": 314,
+      "wars": 26,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 661,
+      "outcome": "computer",
+      "rounds": 126,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 14
+    },
+    {
+      "seed": 662,
+      "outcome": "human",
+      "rounds": 78,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 663,
+      "outcome": "computer",
+      "rounds": 194,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 664,
+      "outcome": "human",
+      "rounds": 52,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 665,
+      "outcome": "human",
+      "rounds": 195,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 666,
+      "outcome": "human",
+      "rounds": 70,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 667,
+      "outcome": "human",
+      "rounds": 242,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 668,
+      "outcome": "computer",
+      "rounds": 110,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 669,
+      "outcome": "computer",
+      "rounds": 417,
+      "wars": 28,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 670,
+      "outcome": "human",
+      "rounds": 67,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 671,
+      "outcome": "human",
+      "rounds": 84,
+      "wars": 2,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 672,
+      "outcome": "human",
+      "rounds": 266,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 673,
+      "outcome": "computer",
+      "rounds": 303,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 674,
+      "outcome": "human",
+      "rounds": 146,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 675,
+      "outcome": "human",
+      "rounds": 412,
+      "wars": 25,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 676,
+      "outcome": "computer",
+      "rounds": 126,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 677,
+      "outcome": "computer",
+      "rounds": 126,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 678,
+      "outcome": "computer",
+      "rounds": 90,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 679,
+      "outcome": "human",
+      "rounds": 535,
+      "wars": 43,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 680,
+      "outcome": "computer",
+      "rounds": 120,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 681,
+      "outcome": "human",
+      "rounds": 44,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 682,
+      "outcome": "computer",
+      "rounds": 58,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 683,
+      "outcome": "computer",
+      "rounds": 98,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 684,
+      "outcome": "computer",
+      "rounds": 496,
+      "wars": 42,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 685,
+      "outcome": "computer",
+      "rounds": 154,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 686,
+      "outcome": "computer",
+      "rounds": 81,
+      "wars": 5,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 687,
+      "outcome": "computer",
+      "rounds": 266,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 688,
+      "outcome": "human",
+      "rounds": 699,
+      "wars": 37,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 689,
+      "outcome": "computer",
+      "rounds": 214,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 690,
+      "outcome": "computer",
+      "rounds": 150,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 691,
+      "outcome": "human",
+      "rounds": 139,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 692,
+      "outcome": "human",
+      "rounds": 142,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 693,
+      "outcome": "computer",
+      "rounds": 171,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 694,
+      "outcome": "computer",
+      "rounds": 209,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 695,
+      "outcome": "human",
+      "rounds": 171,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 696,
+      "outcome": "human",
+      "rounds": 20,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 697,
+      "outcome": "computer",
+      "rounds": 236,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 698,
+      "outcome": "computer",
+      "rounds": 488,
+      "wars": 31,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 699,
+      "outcome": "computer",
+      "rounds": 60,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 700,
+      "outcome": "human",
+      "rounds": 206,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 701,
+      "outcome": "computer",
+      "rounds": 238,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 702,
+      "outcome": "computer",
+      "rounds": 196,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 703,
+      "outcome": "computer",
+      "rounds": 525,
+      "wars": 43,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 704,
+      "outcome": "human",
+      "rounds": 37,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 705,
+      "outcome": "human",
+      "rounds": 60,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 706,
+      "outcome": "human",
+      "rounds": 367,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 707,
+      "outcome": "computer",
+      "rounds": 30,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 708,
+      "outcome": "computer",
+      "rounds": 122,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 709,
+      "outcome": "human",
+      "rounds": 117,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 710,
+      "outcome": "human",
+      "rounds": 80,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 711,
+      "outcome": "computer",
+      "rounds": 554,
+      "wars": 41,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 712,
+      "outcome": "human",
+      "rounds": 196,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 713,
+      "outcome": "computer",
+      "rounds": 258,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 714,
+      "outcome": "human",
+      "rounds": 938,
+      "wars": 60,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 715,
+      "outcome": "computer",
+      "rounds": 115,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 716,
+      "outcome": "human",
+      "rounds": 861,
+      "wars": 64,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 717,
+      "outcome": "human",
+      "rounds": 210,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 718,
+      "outcome": "computer",
+      "rounds": 541,
+      "wars": 37,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 719,
+      "outcome": "human",
+      "rounds": 200,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 720,
+      "outcome": "computer",
+      "rounds": 231,
+      "wars": 15,
+      "twists": 1,
+      "biggest": 16
+    },
+    {
+      "seed": 721,
+      "outcome": "human",
+      "rounds": 207,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 722,
+      "outcome": "computer",
+      "rounds": 100,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 723,
+      "outcome": "human",
+      "rounds": 220,
+      "wars": 19,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 724,
+      "outcome": "computer",
+      "rounds": 104,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 725,
+      "outcome": "human",
+      "rounds": 163,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 726,
+      "outcome": "human",
+      "rounds": 192,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 727,
+      "outcome": "human",
+      "rounds": 309,
+      "wars": 27,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 728,
+      "outcome": "computer",
+      "rounds": 98,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 729,
+      "outcome": "human",
+      "rounds": 184,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 730,
+      "outcome": "computer",
+      "rounds": 141,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 16
+    },
+    {
+      "seed": 731,
+      "outcome": "human",
+      "rounds": 115,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 732,
+      "outcome": "human",
+      "rounds": 48,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 733,
+      "outcome": "computer",
+      "rounds": 134,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 734,
+      "outcome": "human",
+      "rounds": 56,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 735,
+      "outcome": "computer",
+      "rounds": 54,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 736,
+      "outcome": "computer",
+      "rounds": 256,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 737,
+      "outcome": "computer",
+      "rounds": 472,
+      "wars": 35,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 738,
+      "outcome": "computer",
+      "rounds": 194,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 739,
+      "outcome": "human",
+      "rounds": 24,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 740,
+      "outcome": "human",
+      "rounds": 98,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 741,
+      "outcome": "computer",
+      "rounds": 89,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 742,
+      "outcome": "computer",
+      "rounds": 116,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 743,
+      "outcome": "computer",
+      "rounds": 83,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 744,
+      "outcome": "human",
+      "rounds": 318,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 745,
+      "outcome": "human",
+      "rounds": 172,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 746,
+      "outcome": "human",
+      "rounds": 254,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 747,
+      "outcome": "human",
+      "rounds": 215,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 748,
+      "outcome": "human",
+      "rounds": 200,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 749,
+      "outcome": "computer",
+      "rounds": 78,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 750,
+      "outcome": "computer",
+      "rounds": 80,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 751,
+      "outcome": "human",
+      "rounds": 88,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 752,
+      "outcome": "computer",
+      "rounds": 35,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 753,
+      "outcome": "computer",
+      "rounds": 182,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 754,
+      "outcome": "human",
+      "rounds": 158,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 755,
+      "outcome": "human",
+      "rounds": 142,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 756,
+      "outcome": "computer",
+      "rounds": 153,
+      "wars": 14,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 757,
+      "outcome": "human",
+      "rounds": 108,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 758,
+      "outcome": "human",
+      "rounds": 363,
+      "wars": 24,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 759,
+      "outcome": "human",
+      "rounds": 45,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 760,
+      "outcome": "computer",
+      "rounds": 256,
+      "wars": 25,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 761,
+      "outcome": "human",
+      "rounds": 246,
+      "wars": 24,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 762,
+      "outcome": "human",
+      "rounds": 835,
+      "wars": 77,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 763,
+      "outcome": "computer",
+      "rounds": 80,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 764,
+      "outcome": "computer",
+      "rounds": 192,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 765,
+      "outcome": "computer",
+      "rounds": 102,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 766,
+      "outcome": "human",
+      "rounds": 210,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 767,
+      "outcome": "computer",
+      "rounds": 108,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 768,
+      "outcome": "human",
+      "rounds": 320,
+      "wars": 30,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 769,
+      "outcome": "human",
+      "rounds": 89,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 770,
+      "outcome": "human",
+      "rounds": 86,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 771,
+      "outcome": "computer",
+      "rounds": 190,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 12
+    },
+    {
+      "seed": 772,
+      "outcome": "computer",
+      "rounds": 150,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 773,
+      "outcome": "computer",
+      "rounds": 120,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 774,
+      "outcome": "human",
+      "rounds": 344,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 775,
+      "outcome": "computer",
+      "rounds": 185,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 776,
+      "outcome": "computer",
+      "rounds": 216,
+      "wars": 18,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 777,
+      "outcome": "human",
+      "rounds": 28,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 778,
+      "outcome": "computer",
+      "rounds": 158,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 779,
+      "outcome": "human",
+      "rounds": 116,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 780,
+      "outcome": "human",
+      "rounds": 110,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 781,
+      "outcome": "human",
+      "rounds": 59,
+      "wars": 8,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 782,
+      "outcome": "human",
+      "rounds": 382,
+      "wars": 28,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 783,
+      "outcome": "computer",
+      "rounds": 162,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 784,
+      "outcome": "computer",
+      "rounds": 86,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 785,
+      "outcome": "human",
+      "rounds": 52,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 786,
+      "outcome": "human",
+      "rounds": 144,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 787,
+      "outcome": "human",
+      "rounds": 52,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 14
+    },
+    {
+      "seed": 788,
+      "outcome": "human",
+      "rounds": 50,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 789,
+      "outcome": "human",
+      "rounds": 127,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 790,
+      "outcome": "human",
+      "rounds": 172,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 791,
+      "outcome": "human",
+      "rounds": 188,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 792,
+      "outcome": "human",
+      "rounds": 250,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 793,
+      "outcome": "computer",
+      "rounds": 54,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 794,
+      "outcome": "human",
+      "rounds": 84,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 795,
+      "outcome": "computer",
+      "rounds": 46,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 796,
+      "outcome": "computer",
+      "rounds": 65,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 797,
+      "outcome": "computer",
+      "rounds": 240,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 798,
+      "outcome": "computer",
+      "rounds": 556,
+      "wars": 49,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 799,
+      "outcome": "human",
+      "rounds": 313,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 800,
+      "outcome": "computer",
+      "rounds": 114,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 801,
+      "outcome": "computer",
+      "rounds": 383,
+      "wars": 26,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 802,
+      "outcome": "human",
+      "rounds": 184,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 803,
+      "outcome": "human",
+      "rounds": 580,
+      "wars": 33,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 804,
+      "outcome": "human",
+      "rounds": 145,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 805,
+      "outcome": "computer",
+      "rounds": 198,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 806,
+      "outcome": "human",
+      "rounds": 54,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 807,
+      "outcome": "computer",
+      "rounds": 272,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 808,
+      "outcome": "human",
+      "rounds": 110,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 809,
+      "outcome": "human",
+      "rounds": 55,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 810,
+      "outcome": "human",
+      "rounds": 48,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 811,
+      "outcome": "computer",
+      "rounds": 97,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 812,
+      "outcome": "human",
+      "rounds": 383,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 813,
+      "outcome": "computer",
+      "rounds": 282,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 814,
+      "outcome": "human",
+      "rounds": 70,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 815,
+      "outcome": "computer",
+      "rounds": 624,
+      "wars": 37,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 816,
+      "outcome": "human",
+      "rounds": 110,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 817,
+      "outcome": "human",
+      "rounds": 136,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 818,
+      "outcome": "human",
+      "rounds": 62,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 819,
+      "outcome": "human",
+      "rounds": 132,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 820,
+      "outcome": "computer",
+      "rounds": 129,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 821,
+      "outcome": "human",
+      "rounds": 68,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 822,
+      "outcome": "human",
+      "rounds": 61,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 823,
+      "outcome": "computer",
+      "rounds": 36,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 824,
+      "outcome": "human",
+      "rounds": 364,
+      "wars": 25,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 825,
+      "outcome": "human",
+      "rounds": 150,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 826,
+      "outcome": "human",
+      "rounds": 125,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 827,
+      "outcome": "human",
+      "rounds": 207,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 828,
+      "outcome": "human",
+      "rounds": 223,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 829,
+      "outcome": "computer",
+      "rounds": 57,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 830,
+      "outcome": "human",
+      "rounds": 227,
+      "wars": 19,
+      "twists": 0,
+      "biggest": 20
+    },
+    {
+      "seed": 831,
+      "outcome": "human",
+      "rounds": 185,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 832,
+      "outcome": "computer",
+      "rounds": 200,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 833,
+      "outcome": "human",
+      "rounds": 424,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 834,
+      "outcome": "human",
+      "rounds": 124,
+      "wars": 9,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 835,
+      "outcome": "human",
+      "rounds": 134,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 836,
+      "outcome": "human",
+      "rounds": 214,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 837,
+      "outcome": "human",
+      "rounds": 496,
+      "wars": 27,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 838,
+      "outcome": "computer",
+      "rounds": 651,
+      "wars": 46,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 839,
+      "outcome": "human",
+      "rounds": 401,
+      "wars": 27,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 840,
+      "outcome": "human",
+      "rounds": 131,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 24
+    },
+    {
+      "seed": 841,
+      "outcome": "computer",
+      "rounds": 112,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 842,
+      "outcome": "human",
+      "rounds": 228,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 843,
+      "outcome": "human",
+      "rounds": 228,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 844,
+      "outcome": "human",
+      "rounds": 44,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 845,
+      "outcome": "human",
+      "rounds": 135,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 846,
+      "outcome": "computer",
+      "rounds": 84,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 847,
+      "outcome": "computer",
+      "rounds": 68,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 848,
+      "outcome": "computer",
+      "rounds": 112,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 849,
+      "outcome": "computer",
+      "rounds": 85,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 850,
+      "outcome": "human",
+      "rounds": 276,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 851,
+      "outcome": "computer",
+      "rounds": 402,
+      "wars": 42,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 852,
+      "outcome": "human",
+      "rounds": 34,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 853,
+      "outcome": "computer",
+      "rounds": 148,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 854,
+      "outcome": "human",
+      "rounds": 490,
+      "wars": 35,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 855,
+      "outcome": "human",
+      "rounds": 122,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 856,
+      "outcome": "computer",
+      "rounds": 108,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 857,
+      "outcome": "computer",
+      "rounds": 80,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 858,
+      "outcome": "computer",
+      "rounds": 58,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 859,
+      "outcome": "computer",
+      "rounds": 290,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 860,
+      "outcome": "computer",
+      "rounds": 60,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 861,
+      "outcome": "computer",
+      "rounds": 84,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 862,
+      "outcome": "human",
+      "rounds": 126,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 863,
+      "outcome": "computer",
+      "rounds": 564,
+      "wars": 30,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 864,
+      "outcome": "human",
+      "rounds": 218,
+      "wars": 14,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 865,
+      "outcome": "computer",
+      "rounds": 316,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 866,
+      "outcome": "computer",
+      "rounds": 76,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 867,
+      "outcome": "human",
+      "rounds": 438,
+      "wars": 25,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 868,
+      "outcome": "computer",
+      "rounds": 156,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 869,
+      "outcome": "computer",
+      "rounds": 44,
+      "wars": 2,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 870,
+      "outcome": "human",
+      "rounds": 80,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 871,
+      "outcome": "computer",
+      "rounds": 130,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 872,
+      "outcome": "human",
+      "rounds": 172,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 873,
+      "outcome": "human",
+      "rounds": 30,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 874,
+      "outcome": "human",
+      "rounds": 149,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 875,
+      "outcome": "computer",
+      "rounds": 206,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 876,
+      "outcome": "human",
+      "rounds": 408,
+      "wars": 36,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 877,
+      "outcome": "human",
+      "rounds": 207,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 878,
+      "outcome": "human",
+      "rounds": 176,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 879,
+      "outcome": "computer",
+      "rounds": 136,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 880,
+      "outcome": "human",
+      "rounds": 210,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 881,
+      "outcome": "computer",
+      "rounds": 165,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 882,
+      "outcome": "human",
+      "rounds": 146,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 883,
+      "outcome": "human",
+      "rounds": 118,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 884,
+      "outcome": "computer",
+      "rounds": 117,
+      "wars": 12,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 885,
+      "outcome": "human",
+      "rounds": 652,
+      "wars": 39,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 886,
+      "outcome": "human",
+      "rounds": 302,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 887,
+      "outcome": "human",
+      "rounds": 218,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 888,
+      "outcome": "computer",
+      "rounds": 112,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 889,
+      "outcome": "human",
+      "rounds": 244,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 890,
+      "outcome": "computer",
+      "rounds": 260,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 891,
+      "outcome": "computer",
+      "rounds": 75,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 34
+    },
+    {
+      "seed": 892,
+      "outcome": "computer",
+      "rounds": 224,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 893,
+      "outcome": "human",
+      "rounds": 258,
+      "wars": 22,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 894,
+      "outcome": "computer",
+      "rounds": 68,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 895,
+      "outcome": "human",
+      "rounds": 682,
+      "wars": 51,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 896,
+      "outcome": "computer",
+      "rounds": 165,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 897,
+      "outcome": "human",
+      "rounds": 202,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 898,
+      "outcome": "computer",
+      "rounds": 175,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 899,
+      "outcome": "computer",
+      "rounds": 222,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 900,
+      "outcome": "computer",
+      "rounds": 190,
+      "wars": 12,
+      "twists": 0,
+      "biggest": 14
+    },
+    {
+      "seed": 901,
+      "outcome": "computer",
+      "rounds": 233,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 16
+    },
+    {
+      "seed": 902,
+      "outcome": "human",
+      "rounds": 70,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 903,
+      "outcome": "computer",
+      "rounds": 126,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 904,
+      "outcome": "human",
+      "rounds": 143,
+      "wars": 13,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 905,
+      "outcome": "computer",
+      "rounds": 82,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 906,
+      "outcome": "computer",
+      "rounds": 103,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 907,
+      "outcome": "human",
+      "rounds": 28,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 908,
+      "outcome": "human",
+      "rounds": 210,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 909,
+      "outcome": "human",
+      "rounds": 186,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 910,
+      "outcome": "computer",
+      "rounds": 198,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 911,
+      "outcome": "human",
+      "rounds": 180,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 912,
+      "outcome": "human",
+      "rounds": 1409,
+      "wars": 88,
+      "twists": 0,
+      "biggest": 26
+    },
+    {
+      "seed": 913,
+      "outcome": "computer",
+      "rounds": 30,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 914,
+      "outcome": "computer",
+      "rounds": 72,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 915,
+      "outcome": "human",
+      "rounds": 263,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 20
+    },
+    {
+      "seed": 916,
+      "outcome": "computer",
+      "rounds": 40,
+      "wars": 7,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 917,
+      "outcome": "human",
+      "rounds": 212,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 918,
+      "outcome": "human",
+      "rounds": 120,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 919,
+      "outcome": "human",
+      "rounds": 62,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 920,
+      "outcome": "computer",
+      "rounds": 233,
+      "wars": 19,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 921,
+      "outcome": "computer",
+      "rounds": 293,
+      "wars": 24,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 922,
+      "outcome": "computer",
+      "rounds": 228,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 923,
+      "outcome": "human",
+      "rounds": 88,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 924,
+      "outcome": "computer",
+      "rounds": 112,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 925,
+      "outcome": "human",
+      "rounds": 134,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 926,
+      "outcome": "human",
+      "rounds": 142,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 927,
+      "outcome": "computer",
+      "rounds": 194,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 928,
+      "outcome": "human",
+      "rounds": 65,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 929,
+      "outcome": "computer",
+      "rounds": 69,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 930,
+      "outcome": "human",
+      "rounds": 749,
+      "wars": 53,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 931,
+      "outcome": "computer",
+      "rounds": 340,
+      "wars": 23,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 932,
+      "outcome": "computer",
+      "rounds": 129,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 933,
+      "outcome": "human",
+      "rounds": 28,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 934,
+      "outcome": "computer",
+      "rounds": 130,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 935,
+      "outcome": "human",
+      "rounds": 129,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 936,
+      "outcome": "human",
+      "rounds": 162,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 937,
+      "outcome": "human",
+      "rounds": 230,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 938,
+      "outcome": "computer",
+      "rounds": 334,
+      "wars": 25,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 939,
+      "outcome": "human",
+      "rounds": 184,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 940,
+      "outcome": "human",
+      "rounds": 570,
+      "wars": 38,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 941,
+      "outcome": "computer",
+      "rounds": 102,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 942,
+      "outcome": "human",
+      "rounds": 204,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 943,
+      "outcome": "human",
+      "rounds": 124,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 944,
+      "outcome": "human",
+      "rounds": 98,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 945,
+      "outcome": "computer",
+      "rounds": 266,
+      "wars": 20,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 946,
+      "outcome": "human",
+      "rounds": 293,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 947,
+      "outcome": "human",
+      "rounds": 86,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 948,
+      "outcome": "computer",
+      "rounds": 64,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 949,
+      "outcome": "computer",
+      "rounds": 102,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 950,
+      "outcome": "computer",
+      "rounds": 146,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 951,
+      "outcome": "human",
+      "rounds": 266,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 952,
+      "outcome": "computer",
+      "rounds": 697,
+      "wars": 48,
+      "twists": 1,
+      "biggest": 18
+    },
+    {
+      "seed": 953,
+      "outcome": "human",
+      "rounds": 138,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 954,
+      "outcome": "computer",
+      "rounds": 125,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 955,
+      "outcome": "human",
+      "rounds": 646,
+      "wars": 43,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 956,
+      "outcome": "human",
+      "rounds": 70,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 957,
+      "outcome": "computer",
+      "rounds": 90,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 958,
+      "outcome": "human",
+      "rounds": 340,
+      "wars": 24,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 959,
+      "outcome": "human",
+      "rounds": 168,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 960,
+      "outcome": "human",
+      "rounds": 139,
+      "wars": 16,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 961,
+      "outcome": "computer",
+      "rounds": 480,
+      "wars": 29,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 962,
+      "outcome": "computer",
+      "rounds": 491,
+      "wars": 38,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 963,
+      "outcome": "human",
+      "rounds": 316,
+      "wars": 19,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 964,
+      "outcome": "human",
+      "rounds": 119,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 965,
+      "outcome": "human",
+      "rounds": 71,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 966,
+      "outcome": "human",
+      "rounds": 42,
+      "wars": 2,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 967,
+      "outcome": "human",
+      "rounds": 78,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 968,
+      "outcome": "human",
+      "rounds": 159,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 969,
+      "outcome": "computer",
+      "rounds": 246,
+      "wars": 17,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 970,
+      "outcome": "computer",
+      "rounds": 141,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 971,
+      "outcome": "computer",
+      "rounds": 98,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 972,
+      "outcome": "human",
+      "rounds": 405,
+      "wars": 25,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 973,
+      "outcome": "human",
+      "rounds": 250,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 974,
+      "outcome": "human",
+      "rounds": 384,
+      "wars": 29,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 975,
+      "outcome": "human",
+      "rounds": 139,
+      "wars": 11,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 976,
+      "outcome": "computer",
+      "rounds": 100,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 977,
+      "outcome": "computer",
+      "rounds": 314,
+      "wars": 22,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 978,
+      "outcome": "computer",
+      "rounds": 144,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 979,
+      "outcome": "human",
+      "rounds": 60,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 980,
+      "outcome": "human",
+      "rounds": 118,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 981,
+      "outcome": "human",
+      "rounds": 76,
+      "wars": 4,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 982,
+      "outcome": "computer",
+      "rounds": 70,
+      "wars": 9,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 983,
+      "outcome": "human",
+      "rounds": 246,
+      "wars": 21,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 984,
+      "outcome": "computer",
+      "rounds": 36,
+      "wars": 3,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 985,
+      "outcome": "human",
+      "rounds": 105,
+      "wars": 6,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 986,
+      "outcome": "human",
+      "rounds": 110,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 987,
+      "outcome": "human",
+      "rounds": 170,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 988,
+      "outcome": "computer",
+      "rounds": 82,
+      "wars": 5,
+      "twists": 1,
+      "biggest": 10
+    },
+    {
+      "seed": 989,
+      "outcome": "human",
+      "rounds": 194,
+      "wars": 18,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 990,
+      "outcome": "computer",
+      "rounds": 66,
+      "wars": 8,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 991,
+      "outcome": "human",
+      "rounds": 188,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 992,
+      "outcome": "human",
+      "rounds": 240,
+      "wars": 13,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 993,
+      "outcome": "computer",
+      "rounds": 187,
+      "wars": 14,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 994,
+      "outcome": "human",
+      "rounds": 218,
+      "wars": 15,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 995,
+      "outcome": "human",
+      "rounds": 179,
+      "wars": 10,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 996,
+      "outcome": "human",
+      "rounds": 44,
+      "wars": 5,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 997,
+      "outcome": "human",
+      "rounds": 320,
+      "wars": 24,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 998,
+      "outcome": "computer",
+      "rounds": 402,
+      "wars": 28,
+      "twists": 0,
+      "biggest": 18
+    },
+    {
+      "seed": 999,
+      "outcome": "human",
+      "rounds": 364,
+      "wars": 27,
+      "twists": 0,
+      "biggest": 10
+    },
+    {
+      "seed": 1000,
+      "outcome": "computer",
+      "rounds": 363,
+      "wars": 32,
+      "twists": 1,
+      "biggest": 18
+    }
+  ]
+}
